@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/react_nika_house_game/static/css/main.6a340f03.css",
-    "main.js": "/react_nika_house_game/static/js/main.fe5f86fc.js",
+    "main.js": "/react_nika_house_game/static/js/main.16b49175.js",
     "static/js/453.a13963a1.chunk.js": "/react_nika_house_game/static/js/453.a13963a1.chunk.js",
     "index.html": "/react_nika_house_game/index.html",
     "main.6a340f03.css.map": "/react_nika_house_game/static/css/main.6a340f03.css.map",
-    "main.fe5f86fc.js.map": "/react_nika_house_game/static/js/main.fe5f86fc.js.map",
+    "main.16b49175.js.map": "/react_nika_house_game/static/js/main.16b49175.js.map",
     "453.a13963a1.chunk.js.map": "/react_nika_house_game/static/js/453.a13963a1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6a340f03.css",
-    "static/js/main.fe5f86fc.js"
+    "static/js/main.16b49175.js"
   ]
 }
