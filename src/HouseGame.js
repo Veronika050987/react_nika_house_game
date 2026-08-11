@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import './HouseGame.css';
 
 const translations = {
-    "Строим дом с HTML и CSS." : "Build a house with HTML and CSS.",
+    "Построй дом с HTML и измени с помощью CSS" : "Build a house with HTML and modify it with CSS",
     "Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу." : "Hover your mouse over the drawing on the left to see the HTML structure. Color the house using the CSS buttons below.",
     "Чертеж (HTML)" : "Drawing (HTML)",
     "Крыша (голова)" : "Roof (head)",
@@ -153,7 +153,7 @@ export default function HouseGame() {
 <button className='language' onClick={() => setIsEnglish(!isEnglish)}>
                 {isEnglish ? "Русский" : "English"}
             </button>
-<h1>{t('Строим дом с HTML и CSS.')} 🏠</h1>
+<h1>{t('Построй дом с HTML и измени с помощью CSS')} 🏠</h1>
 <p>{t('Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу.')}</p>
  
       <div className='gameZone'>
