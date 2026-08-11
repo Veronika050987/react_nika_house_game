@@ -1,0 +1,97 @@
+
+    .gameZone {
+
+      display: flex;
+
+      justify-content: space-around;
+
+      align-items: center;
+
+      flex-wrap: wrap;
+
+      margin-top: 20px
+
+    }
+
+    .blueprintPart {
+
+      padding: 15px;
+
+      margin: 10px 0;
+
+      background-color: #3498db;
+
+      color: white;
+
+      cursor: pointer;
+
+      border-radius: 5px;
+
+      font-weight: bold;
+
+      transition: transform 0.2s;
+
+    }
+
+    .houseContainer {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      width: 300px
+
+    }
+
+    .foundation {
+
+      width: 220px;
+
+      height: 30px;
+
+      background-color: #7f8c8d;
+
+      border-radius: 3px
+
+    }
+
+    .infoBox {
+
+      height: 40px;
+
+      margin-top: 15px;
+
+      font-size: 18px;
+
+      color: #e67e22;
+
+      font-weight: bold
+
+    }
+
+.language
+{
+    border: none;
+    border-radius: 5px;
+    background-color: #3CB371;
+    font-size: 16px; 
+    color: #F0F8FF;
+    height: 22px;
+    cursor: pointer;
+    margin: 10px;
+    margin-bottom: 20px;
+}
+.language:hover
+{
+    border: none;
+    border-radius: 5px;
+    background-color: #2E8B57;
+    font-size: 16px; 
+    color: #F0F8FF;
+    height: 21px;
+    cursor: pointer;
+    margin: 10px;
+    margin-bottom: 20px;
+}
