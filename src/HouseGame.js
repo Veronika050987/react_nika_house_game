@@ -1,5 +1,8 @@
 import React, { useState } from 'react';
 import './HouseGame.css';
+import control from './img/control.png';
+import drawing from './img/drawing.png';
+import house from './img/house.png';
 
 const translations = {
     "Построй дом с HTML и измени с помощью CSS" : "Build a house with HTML and modify it with CSS",
@@ -24,7 +27,6 @@ const translations = {
     "Включить день" : "Switch on day",
     "Включить ночь" : "Switch on night"
 }
-
 
 export default function HouseGame() {
   const [isEnglish, setIsEnglish] = useState(false);
@@ -153,14 +155,17 @@ export default function HouseGame() {
 <button className='language' onClick={() => setIsEnglish(!isEnglish)}>
                 {isEnglish ? "Русский" : "English"}
             </button>
-<h1>{t('Построй дом с HTML и измени с помощью CSS')} 🏠</h1>
+<h1>{t('Построй дом с HTML и измени с помощью CSS')}</h1>
 <p>{t('Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу.')}</p>
  
       <div className='gameZone'>
 
         {/* ЧЕРТЕЖ (HTML) */}
 <div style={styles.blueprint}>
-<h3>📋 {t('Чертеж (HTML)')}</h3>
+<h3 className='drawing'>
+  <img src={drawing} width={34} height={34} alt="Drawing"/> 
+  {t('Чертеж (HTML)')}
+  </h3>
 <div 
 
             className='blueprintPart'
@@ -205,7 +210,10 @@ export default function HouseGame() {
  
         {/* ВИЗУАЛИЗАЦИЯ ДОМА */}
 <div className='houseContainer'>
-<h3>🎨 {t('Твой дом (веб страница)')}</h3>
+<h3 className='drawing'>
+  <img src={house} width={30} height={30} alt='House'/>
+  {t('Твой дом (веб страница)')}
+  </h3>
 <div style={styles.roof}></div>
 <div div style={styles.walls}>
 <div style={styles.window}></div>
@@ -216,7 +224,10 @@ export default function HouseGame() {
  
       {/* УПРАВЛЕНИЕ (CSS) */}
 <div style={styles.controls}>
-<h3>🎮 {t('Пульт управления (CSS)')}</h3>
+<h3 className='drawing'>
+   <img src={control} width={30} height={40} alt='Control'/>
+  {t('Пульт управления (CSS)')}
+  </h3>
 <div>
 <span style={{ marginRight: '10px' }}>{t('Цвет крыши:')}</span>
 <button style={{ ...styles.button, backgroundColor: '#e74c3c', color: 'white' }} onClick={() => setRoofColor('#e74c3c')}>{t('Красный')}</button>

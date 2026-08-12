@@ -13,6 +13,13 @@
 
     }
 
+    .drawing
+    {
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+    }
+
     .blueprintPart {
 
       padding: 15px;
@@ -81,7 +88,7 @@
     height: 22px;
     cursor: pointer;
     margin: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 2px;
 }
 .language:hover
 {
@@ -93,5 +100,5 @@
     height: 21px;
     cursor: pointer;
     margin: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 2px;
 }
