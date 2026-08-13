@@ -1,18 +1,22 @@
 {
   "files": {
-    "main.css": "/react_nika_house_game/static/css/main.a993d883.css",
-    "main.js": "/react_nika_house_game/static/js/main.9bb13040.js",
+    "main.css": "/react_nika_house_game/static/css/main.9d843d66.css",
+    "main.js": "/react_nika_house_game/static/js/main.24bb1b91.js",
     "static/js/453.a13963a1.chunk.js": "/react_nika_house_game/static/js/453.a13963a1.chunk.js",
-    "static/media/house.png": "/react_nika_house_game/static/media/house.df6fa9b0de5fbc3e327e.png",
+    "static/media/housik.png": "/react_nika_house_game/static/media/housik.92f237dae7c0ed67f77e.png",
     "static/media/drawing.png": "/react_nika_house_game/static/media/drawing.99fa54625d3b0f155d3b.png",
     "static/media/control.png": "/react_nika_house_game/static/media/control.92a8ae98f9a8568a74b3.png",
+    "static/media/html.png": "/react_nika_house_game/static/media/html.253d7e41f42525069111.png",
+    "static/media/web.png": "/react_nika_house_game/static/media/web.0bf385802fdd22c6b3c7.png",
+    "static/media/css.png": "/react_nika_house_game/static/media/css.0a50803caa68f10d8010.png",
+    "static/media/html2.png": "/react_nika_house_game/static/media/html2.919795a22a8c6194491e.png",
     "index.html": "/react_nika_house_game/index.html",
-    "main.a993d883.css.map": "/react_nika_house_game/static/css/main.a993d883.css.map",
-    "main.9bb13040.js.map": "/react_nika_house_game/static/js/main.9bb13040.js.map",
+    "main.9d843d66.css.map": "/react_nika_house_game/static/css/main.9d843d66.css.map",
+    "main.24bb1b91.js.map": "/react_nika_house_game/static/js/main.24bb1b91.js.map",
     "453.a13963a1.chunk.js.map": "/react_nika_house_game/static/js/453.a13963a1.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a993d883.css",
-    "static/js/main.9bb13040.js"
+    "static/css/main.9d843d66.css",
+    "static/js/main.24bb1b91.js"
   ]
 }
