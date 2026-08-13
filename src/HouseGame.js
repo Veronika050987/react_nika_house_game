@@ -2,10 +2,15 @@ import React, { useState } from 'react';
 import './HouseGame.css';
 import control from './img/control.png';
 import drawing from './img/drawing.png';
-import house from './img/house.png';
+import housik from './img/housik.png';
+import html from './img/html.png';
+import html2 from './img/html2.png';
+import css from './img/css.png';
+import web from './img/web.png';
 
 const translations = {
-    "Построй дом с HTML и измени с помощью CSS" : "Build a house with HTML and modify it with CSS",
+    "Построй дом с " : "Build a house with ",
+    "и измени с помощью CSS" : "and modify it with CSS",
     "Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу." : "Hover your mouse over the drawing on the left to see the HTML structure. Color the house using the CSS buttons below.",
     "Чертеж (HTML)" : "Drawing (HTML)",
     "Крыша (голова)" : "Roof (head)",
@@ -14,7 +19,8 @@ const translations = {
     "Стены (тело)" : "Walls (body)",
     "Фундамент это тег <footer>. Наша опора и ноги дома." : "Foundation is a <footer> tag. This is our base and house feet.",
     "Фундамент (ноги)" : "Foundation (feet)",
-    "Твой дом (веб страница)" : "Your house (web page)",
+    "Твой дом (" : "Your house (",
+    " страница)" : " page)",
     "Пульт управления (CSS)" : "Control panel (CSS)",
     "Цвет крыши:" : "Roof color:",
     "Красный" : "Red",
@@ -127,7 +133,7 @@ export default function HouseGame() {
 
       padding: '20px',
 
-      backgroundColor: isNight ? '#1a252f' : '#FAEBD7',
+      backgroundColor: isNight ? '#191970' : '#FAEBD7',
 
       borderRadius: '10px',
 
@@ -155,16 +161,23 @@ export default function HouseGame() {
 <button className='language' onClick={() => setIsEnglish(!isEnglish)}>
                 {isEnglish ? "Русский" : "English"}
             </button>
-<h1>{t('Построй дом с HTML и измени с помощью CSS')}</h1>
-<p>{t('Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу.')}</p>
+<h1 className='header'>{t('Построй дом с ')} 
+  <img src={html} width={75} height={34} alt="HTML"/> 
+  {t(' и измени с помощью ')}
+  <img src={css} width={65} height={34} alt="CSS"/> 
+  </h1>
+<p className='text'>
+  {t('Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу.')}
+</p>
  
       <div className='gameZone'>
 
         {/* ЧЕРТЕЖ (HTML) */}
 <div style={styles.blueprint}>
 <h3 className='drawing'>
+  <img src={html2} width={75} height={34} alt="HTML2"/> 
+  {t('Чертеж')}
   <img src={drawing} width={34} height={34} alt="Drawing"/> 
-  {t('Чертеж (HTML)')}
   </h3>
 <div 
 
@@ -211,8 +224,10 @@ export default function HouseGame() {
         {/* ВИЗУАЛИЗАЦИЯ ДОМА */}
 <div className='houseContainer'>
 <h3 className='drawing'>
-  <img src={house} width={30} height={30} alt='House'/>
-  {t('Твой дом (веб страница)')}
+  <img src={housik} width={30} height={30} alt='House'/>
+  {t('Твой дом (')}
+  <img src={web} width={60} height={30} alt='Web'/>
+  {t(' страница)')}
   </h3>
 <div style={styles.roof}></div>
 <div div style={styles.walls}>
@@ -226,7 +241,8 @@ export default function HouseGame() {
 <div style={styles.controls}>
 <h3 className='drawing'>
    <img src={control} width={30} height={40} alt='Control'/>
-  {t('Пульт управления (CSS)')}
+  {t('Пульт управления')}
+  <img src={css} width={60} height={30} alt="CSS"/>
   </h3>
 <div>
 <span style={{ marginRight: '10px' }}>{t('Цвет крыши:')}</span>
@@ -245,7 +261,7 @@ export default function HouseGame() {
         <div style={{ marginTop: '15px' }}>
 <button 
 
-            style={{ ...styles.button, backgroundColor: isNight ? '#f1c40f' : '#2c3e50', color: isNight ? '#000' : '#fff' }} 
+            style={{ ...styles.button, backgroundColor: isNight ? '#f1c40f' : '#2c3e50', color: isNight ? '#191970' : '#fff' }} 
 
             onClick={() => setIsNight(!isNight)}
 >

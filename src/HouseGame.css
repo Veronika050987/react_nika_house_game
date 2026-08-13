@@ -1,4 +1,10 @@
 
+    .header{
+      color: #FF6347;
+    }
+    .text{
+      color: #008080;
+    }
     .gameZone {
 
       display: flex;
