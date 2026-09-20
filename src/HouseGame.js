@@ -9,37 +9,120 @@ import css from './img/css.png';
 import web from './img/web.png';
 
 const translations = {
-    "Построй дом с " : "Build a house with ",
-    " и измени с помощью" : " and modify it with",
-    "Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу." : "Hover your mouse over the drawing on the left to see the HTML structure. Color the house using the CSS buttons below.",
-    "Чертёж" : "Drawing",
-    "Крыша (голова)" : "Roof (head)",
-    "Крыша это тег <head>. Там хранятся важные настройки и голова дома." : "Roof is a <head> tag. It stores important settings and the head of the house.",
-    "Стены это тег <body>. Это главное тело дома, где происходят все события." : "Walls is a <body> tag. This is the main house body where everything happends.",
-    "Стены (тело)" : "Walls (body)",
-    "Фундамент это тег <footer>. Наша опора и ноги дома." : "Foundation is a <footer> tag. This is our base and house feet.",
-    "Фундамент (ноги)" : "Foundation (feet)",
-    "Твой дом (" : "Your house (",
-    " страница)" : " page)",
-    "Пульт управления" : "Control panel",
-    "Цвет крыши:" : "Roof color:",
-    "Красный" : "Red",
-    "Синий" : "Blue",
-    "Зелёный" : "Green",
-    "Цвет стен:" : "Walls color:",
-    "Жёлтый" : "Yellow",
-    "Фиолетовый" : "Violet",
-    "Оранжевый" : "Orange",
-    "Включить день" : "Switch on day",
-    "Включить ночь" : "Switch on night"
+    "Построй дом с " : {
+     "en" : "Build a house with ",
+     "fr" : "Construis une maison avec "
+  },
+    " и измени с помощью " : {
+      "en" : " and modify it with ",
+      "fr" : " et modifie-la avec "
+    },
+    "Наведи мышку на чертеж слева, чтобы узнать структуру HTML. Раскрась дом с помощью кнопок CSS снизу." : {
+      "en" : "Hover your mouse over the drawing on the left to see the HTML structure. Color the house using the CSS buttons below.",
+      "fr" : "Passe la souris sur le dessin à gauche pour trouver la structure HTML. Colore la maison avec les boutons CSS ci-dessous."
+    },
+    "Чертёж" : {
+      "en" : "Drawing",
+      "fr" : "Croquis"
+    },
+    "Крыша (голова)" : {
+      "en" : "Roof (head)",
+      "fr" : "Toiture (tête)"
+    },
+    "Крыша это тег <head>. Там хранятся важные настройки и голова дома." : {
+      "en" : "Roof is a <head> tag. It stores important settings and the head of the house.",
+      "fr" : "La toiture est un tag <head>. Il stocke les paramètres importants et la tête de la maison. "
+    },
+    "Стены это тег <body>. Это главное тело дома, где происходят все события." : {
+      "en" : "Walls is a <body> tag. This is the main house body where everything happends.",
+      "fr" : "Les mures est un tag <body>. C'est le corps principal de la maison, où tous les événements se produisent."
+    },
+    "Стены (тело)" : {
+      "en" : "Walls (body)",
+      "fr" : "Mures (corps)"
+    },
+    "Фундамент это тег <footer>. Наша опора и ноги дома." : {
+      "en" : "Foundation is a <footer> tag. This is our base and house feet.",
+      "fr" : "La fondation est un tag <footer>. C'est notre base. Ce sont les pieds de la maison."
+    },
+    "Фундамент (ноги)" : {
+      "en" : "Foundation (feet)",
+      "fr" : "Fondation (pieds)"
+    },
+    "Твой дом (" : {
+      "en" : "Your house (",
+      "fr" : "Ta maison ("
+    },
+    " страница)" : {
+      "en" : " page)",
+      "fr" : " page)"
+    },
+    "Пульт управления" : {
+      "en" : "Control panel",
+      "fr" : "Panneau de contrôle"
+    },
+    "Цвет крыши:" : {
+      "en" : "Roof color:",
+      "fr" : "Couleur de la toiture:"
+    },
+    "Красный" : {
+      "en" : "Red",
+      "fr" : "Rouge"
+    },
+    "Синий" : {
+      "en" : "Blue",
+      "fr" : "Bleu"
+    },
+    "Зелёный" : {
+      "en" : "Green",
+      "fr" : "Vert"
+    },
+    "Цвет стен:" : {
+      "en" : "Walls color:",
+      "fr" : "Couleur des mures:"
+    },
+    "Жёлтый" : {
+      "en" : "Yellow",
+      "fr" : "Jaune"
+    },
+    "Фиолетовый" : {
+      "en" : "Violet",
+      "fr" : "Violet"
+    },
+    "Оранжевый" : {
+      "en" : "Orange",
+      "fr" : "Orange"
+    },
+    "Включить день" : {
+      "en" : "Switch on day",
+      "fr" : "Tourner sur le jour"
+    },
+    "Включить ночь" : {
+      "en" : "Switch on night",
+      "fr" : "Tourner sur la nuit"
+    }
 }
 
 export default function HouseGame() {
-  const [isEnglish, setIsEnglish] = useState(false);
+  const [language, setLanguage] = useState('ru');
 
-  const t = (text) => (isEnglish && translations[text] ? translations[text] : text);
-  // Состояния для CSS стилей
-
+  const t = (text) => {
+        return translations[text]?.[language] || text;
+    };
+  
+  // Функция для циклического переключения языков ru -> en -> fr -> ru
+    const toggleLanguage = () => {
+        if (language === 'ru') setLanguage('en');
+        else if (language === 'en') setLanguage('fr');
+        else setLanguage('ru');
+    };
+ 
+    // Текст для отображения текущего выбранного языка на кнопке
+    const getLanguageButtonLabel = () => {
+        if (language === 'ru') return "Русский";
+        if (language === 'en') return "English";
+        return "Français";
+    };
   const [houseColor, setHouseColor] = useState('#f1c40f'); // цвет стен
 
   const [roofColor, setRoofColor] = useState('#e74c3c'); // цвет крыши
@@ -183,12 +266,12 @@ window: {
  
   return (
 <div style={styles.container}>
-<button className='language' onClick={() => setIsEnglish(!isEnglish)}>
-                {isEnglish ? "Русский" : "English"}
+<button className='language' onClick={toggleLanguage}>
+                {getLanguageButtonLabel()}
             </button>
 <h1 className='header'>{t('Построй дом с ')} 
   <img src={html} width={75} height={34} alt="HTML"/> 
-  {t(' и измени с помощью')}
+  {t(' и измени с помощью ')}
   <img src={css} width={65} height={34} alt="CSS"/> 
 </h1>
 <p className='text'>
